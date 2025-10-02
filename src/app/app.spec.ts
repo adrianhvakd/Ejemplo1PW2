@@ -8,7 +8,7 @@ describe('App', () => {
       imports: [App],
       providers: [provideZonelessChangeDetection()]
     }).compileComponents();
-  });
+  }); 
 
   it('should create the app', () => {
     const fixture = TestBed.createComponent(App);

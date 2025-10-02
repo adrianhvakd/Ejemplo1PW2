@@ -1,0 +1,15 @@
+.h1title{
+    color: wheat;
+    text-align: center;
+    font-size: 40px;
+    margin: 0;
+}
+
+header{
+    background-color: darkcyan;
+    height: 5em;
+    color: aliceblue;
+    padding: 10px;
+    text-align: center;
+    font-size: 2em;
+}
